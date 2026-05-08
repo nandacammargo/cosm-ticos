@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ethora | Cosméticos Naturais & Skincare Vegano</title>
+    <meta name="description" content="Descubra a beleza limpa com a Ethora. Cosméticos naturais, skincare vegano e alta tecnologia botânica para uma pele radiante e sustentável.">
+    <meta name="keywords" content="cosméticos naturais, skincare vegano, beleza limpa, bakuchiol, shampoo sólido, sustentabilidade">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .cta-btn {
+            background-color: var(--botanical-green);
+            color: white;
+            padding: 1rem 2.5rem;
+            border: none;
+            border-radius: 50px;
+            font-family: 'Outfit', sans-serif;
+            font-weight: 500;
+            cursor: pointer;
+            transition: transform 0.3s, background 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .cta-btn:hover {
+            background-color: var(--sage-forest);
+            transform: scale(1.05);
+        }
+        .product-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 3rem;
+            padding: 4rem 10%;
+        }
+        .product-card {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 20px;
+            text-align: center;
+            transition: transform 0.3s;
+        }
+        .product-card:hover { transform: translateY(-10px); }
+        .product-card img { width: 100%; border-radius: 15px; margin-bottom: 1.5rem; }
+        .product-card h3 { margin-bottom: 0.5rem; font-size: 1.8rem; }
+        .product-card .price { color: var(--terracotta); font-weight: 600; font-size: 1.2rem; }
+        
+        .hero-banner {
+            height: 100vh;
+            background: linear-gradient(rgba(0,0,0,0.1), rgba(0,0,0,0.1)), url('ethora_packaging_luxury.png');
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            color: white;
+        }
+        .hero-banner h1 { font-size: 5rem; margin-bottom: 1rem; text-shadow: 0 4px 10px rgba(0,0,0,0.2); }
+        .hero-banner p { font-size: 1.5rem; margin-bottom: 2rem; }
+
+        .biophilic-section {
+            background-color: var(--sand);
+            padding: 6rem 10%;
+            display: flex;
+            align-items: center;
+            gap: 4rem;
+        }
+        .biophilic-image { flex: 1; }
+        .biophilic-content { flex: 1; }
+        .biophilic-image img { width: 100%; border-radius: 30px; }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Ethora</div>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="#shop">Loja</a></li>
+                <li><a href="sobre.html">Nossa Essência</a></li>
+                <li><a href="analise_financeira.html">Financeiro</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero-banner">
+            <div class="fade-in">
+                <h1>Sua pele em harmonia com a natureza.</h1>
+                <p>Onde a essência botânica encontra o cuidado premium.</p>
+                <p style="font-size: 1rem; opacity: 0.8; margin-top: -1rem; margin-bottom: 2rem;">Frete grátis acima de R$ 150 | Até 6x sem juros</p>
+                <a href="#shop" class="cta-btn">Conhecer o Ritual</a>
+            </div>
+        </section>
+
+        <section id="values" style="background: white; padding: 4rem 10%; text-align: center;">
+            <div class="name-grid">
+                <div class="name-card">
+                    <span style="font-size: 2.5rem;">🍃</span>
+                    <h3>Essência Amazônica</h3>
+                    <p>Ativos puros colhidos de forma ética no coração da floresta.</p>
+                </div>
+                <div class="name-card">
+                    <span style="font-size: 2.5rem;">♻️</span>
+                    <h3>Respeito Radical</h3>
+                    <p>Embalagens 100% livres de plástico para um futuro limpo.</p>
+                </div>
+                <div class="name-card">
+                    <span style="font-size: 2.5rem;">🐰</span>
+                    <h3>Ética Botânica</h3>
+                    <p>Certificação Cruelty-Free e fórmulas 100% veganas.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="shop">
+            <h2 style="text-align: center; font-size: 3rem; margin-top: 4rem;">Produtos da Nova Era</h2>
+            <div class="product-grid">
+                <div class="product-card fade-in">
+                    <img src="ethora_shampoo.png" alt="Shampoo Sólido">
+                    <h3>Shampoo Alecrim</h3>
+                    <p>Vitalidade cítrica para fios leves e saudáveis.</p>
+                    <p class="price">R$ 41,48</p>
+                    <button class="cta-btn" style="padding: 0.8rem 1.5rem; font-size: 0.9rem; margin-top: 1rem;">Comprar</button>
+                </div>
+                <div class="product-card fade-in delay-1">
+                    <img src="ethora_bakuchiol.png" alt="Sérum Bakuchiol">
+                    <h3>Sérum Bakuchiol</h3>
+                    <p>Ouro botânico: a alternativa gentil ao retinol.</p>
+                    <p class="price">R$ 89,00</p>
+                    <button class="cta-btn" style="padding: 0.8rem 1.5rem; font-size: 0.9rem; margin-top: 1rem;">Comprar</button>
+                </div>
+                <div class="product-card fade-in delay-2">
+                    <img src="ethora_branding_concept_1778193443905.png" alt="Sabonete de Argila">
+                    <h3>Argila Branca</h3>
+                    <p>O toque suave da terra para uma pele radiante.</p>
+                    <p class="price">R$ 38,00</p>
+                    <button class="cta-btn" style="padding: 0.8rem 1.5rem; font-size: 0.9rem; margin-top: 1rem;">Comprar</button>
+                </div>
+                <div class="product-card fade-in delay-2">
+                    <img src="ethora_packaging_luxury.png" alt="Hidratante Copaíba">
+                    <h3>Bálsamo Copaíba</h3>
+                    <p>Regeneração profunda com o poder da floresta.</p>
+                    <p class="price">R$ 72,00</p>
+                    <button class="cta-btn" style="padding: 0.8rem 1.5rem; font-size: 0.9rem; margin-top: 1rem;">Comprar</button>
+                </div>
+            </div>
+        </section>
+
+        <section class="biophilic-section">
+            <div class="biophilic-content">
+                <h2 style="font-size: 3rem; margin-bottom: 1.5rem;">Beleza Transparente</h2>
+                <p style="font-size: 1.2rem; margin-bottom: 2rem;">
+                    Na Ethora, o futuro da beleza em 2026 é sobre honestidade. Não escondemos nada: cada gota de óleo e cada grama de argila é rastreada para garantir que estamos regenerando o mundo enquanto cuidamos de você. Somos o elo entre a alta tecnologia natural e o respeito à vida.
+                </p>
+                <a href="sobre.html" class="cta-btn">Conheça Nossa História</a>
+            </div>
+            <div class="biophilic-image">
+                <img src="ethora_unboxing.png" alt="Conceito Biofílico">
+            </div>
+        </section>
+    </main>
+
+    <footer style="background: var(--sand); color: var(--text-dark); padding: 4rem 10%;">
+        <div style="display: flex; justify-content: space-between; flex-wrap: wrap; gap: 2rem;">
+            <div style="flex: 1; min-width: 250px;">
+                <h3 class="logo" style="margin-bottom: 1rem;">Ethora</h3>
+                <p>Cuidado botânico consciente para a pele do futuro.</p>
+            </div>
+            <div style="flex: 1; min-width: 150px;">
+                <h4>Atendimento</h4>
+                <ul style="list-style: none; margin-top: 1rem;">
+                    <li><a href="#" style="text-decoration: none; color: inherit; opacity: 0.7;">Trocas e Devoluções</a></li>
+                    <li><a href="#" style="text-decoration: none; color: inherit; opacity: 0.7;">Privacidade / LGPD</a></li>
+                    <li><a href="#" style="text-decoration: none; color: inherit; opacity: 0.7;">Termos de Uso</a></li>
+                </ul>
+            </div>
+            <div style="flex: 1; min-width: 200px;">
+                <h4>Segurança</h4>
+                <div style="display: flex; gap: 1rem; margin-top: 1rem; font-size: 1.5rem;">
+                    <span>🔒</span> <span>✅</span> <span>💳</span>
+                </div>
+            </div>
+        </div>
+        <div style="text-align: center; margin-top: 3rem; opacity: 0.5; font-size: 0.8rem;">
+            &copy; 2026 Ethora | Todos os direitos reservados.
+        </div>
+    </footer>
+</body>
+</html>

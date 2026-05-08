@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sobre Nós | Ethora - Beleza que Regenera</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .about-section {
+            padding: 8rem 10% 4rem;
+            max-width: 1000px;
+            margin: 0 auto;
+        }
+        .about-header { text-align: center; margin-bottom: 4rem; }
+        .about-header h1 { font-size: 4rem; color: var(--sage-forest); margin-bottom: 1.5rem; }
+        .about-header p { font-size: 1.4rem; color: var(--terracotta); font-style: italic; }
+
+        .about-content { font-size: 1.2rem; line-height: 1.8; color: #444; }
+        .about-content h2 { font-size: 2.5rem; margin-top: 4rem; margin-bottom: 1.5rem; color: var(--sage-forest); }
+        .about-content p { margin-bottom: 2rem; }
+
+        .about-image {
+            width: 100%;
+            height: 500px;
+            background: url('ethora_branding_concept_1778193443905.png');
+            background-size: cover;
+            background-position: center;
+            border-radius: 40px;
+            margin: 4rem 0;
+            box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+        }
+
+        .values-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 4rem;
+        }
+        .value-item {
+            background: var(--sand);
+            padding: 2.5rem;
+            border-radius: 30px;
+            text-align: center;
+        }
+        .value-item h3 { margin-bottom: 1rem; color: var(--sage-forest); }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo"><a href="index.html" style="text-decoration: none; color: inherit;">Ethora</a></div>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="index.html#shop">Produtos</a></li>
+                <li><a href="analise_financeira.html">Financeiro</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="about-section">
+        <div class="about-header fade-in">
+            <h1>Nossa Essência</h1>
+            <p>Onde o Ethos encontra a Flora.</p>
+        </div>
+
+        <div class="about-content fade-in delay-1">
+            <p>
+                A Ethora não nasceu em uma sala de reuniões, mas no silêncio vibrante da floresta e na precisão científica do laboratório. Em 2026, acreditamos que a beleza não deve ser um compromisso entre eficácia e consciência. Ela deve ser a união absoluta de ambos.
+            </p>
+
+            <div class="about-image"></div>
+
+            <h2>Beleza Biofílica</h2>
+            <p>
+                Nossa filosofia é baseada na biofilia — o amor intrínseco pela vida. Desenvolvemos fórmulas que falam a mesma língua da sua pele, mimetizando os processos naturais de renovação. Quando você usa Ethora, você não está apenas aplicando um produto; você está integrando a inteligência botânica da Amazônia à sua biologia.
+            </p>
+
+            <h2>Transparência Radical</h2>
+            <p>
+                Sabemos exatamente de onde vem cada gota de óleo de copaíba e cada grama de argila branca. Nossa cadeia é curta, ética e transparente. Trabalhamos diretamente com comunidades tradicionais, garantindo que a floresta permaneça de pé e as mãos que colhem sejam respeitadas.
+            </p>
+
+            <div class="values-grid">
+                <div class="value-item">
+                    <h3>Puro</h3>
+                    <p>Ingredientes colhidos no tempo da natureza, sem pressa e sem químicos sintéticos agressivos.</p>
+                </div>
+                <div class="value-item">
+                    <h3>Livre</h3>
+                    <p>100% livre de plásticos, parabenos e crueldade animal. Nossa ética não tem exceções.</p>
+                </div>
+                <div class="value-item">
+                    <h3>Futuro</h3>
+                    <p>Beleza é regeneração. Cada produto Ethora devolve ao planeta mais do que retira.</p>
+                </div>
+            </div>
+
+            <h2 style="text-align: center; margin-top: 6rem;">Seja parte da nova era.</h2>
+            <div style="text-align: center; margin-top: 2rem;">
+                <a href="index.html#shop" class="cta-btn">Explorar o Ritual</a>
+            </div>
+        </div>
+    </main>
+
+    <footer style="background: var(--sand); padding: 4rem 10%; text-align: center; margin-top: 4rem;">
+        <p>&copy; 2026 Ethora | Alta Tecnologia Natural</p>
+    </footer>
+</body>
+</html>

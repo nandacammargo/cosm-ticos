@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Análise Financeira | Ethora</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .finance-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 2rem;
+            margin-top: 3rem;
+        }
+        .stats-card {
+            background: white;
+            padding: 2.5rem;
+            border-radius: 30px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+        .stats-card h3 {
+            color: var(--sage-forest);
+            margin-bottom: 1.5rem;
+            font-size: 1.5rem;
+        }
+        .data-row {
+            display: flex;
+            justify-content: space-between;
+            padding: 1rem 0;
+            border-bottom: 1px solid #f0f0f0;
+        }
+        .data-row:last-child { border: none; }
+        .data-row .label { color: #666; }
+        .data-row .value { font-weight: 600; color: var(--text-dark); }
+        .highlight { color: var(--terracotta) !important; font-size: 1.2rem; }
+        
+        .chart-sim {
+            height: 20px;
+            background: #eee;
+            border-radius: 10px;
+            margin-top: 5px;
+            overflow: hidden;
+        }
+        .chart-fill {
+            height: 100%;
+            background: var(--sage-forest);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo"><a href="index.html" style="text-decoration: none; color: inherit;">Ethora</a></div>
+            <ul>
+                <li><a href="index.html" style="text-decoration: none; color: inherit;">Branding</a></li>
+                <li style="color: var(--terracotta);">Financeiro</li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="finance">
+            <h1 class="fade-in">Viabilidade Financeira</h1>
+            <p class="fade-in delay-1">Análise detalhada de precificação para o Sabonete Facial Ethora.</p>
+
+            <div class="finance-grid fade-in delay-2">
+                <div class="stats-card">
+                    <h3>Composição do Preço</h3>
+                    <div class="data-row">
+                        <span class="label">Custo Base (Prod + Emb)</span>
+                        <span class="value">R$ 12,00</span>
+                    </div>
+                    <div class="data-row">
+                        <span class="label">Taxa Plataforma (7%)</span>
+                        <span class="value">R$ 2,90</span>
+                    </div>
+                    <div class="data-row">
+                        <span class="label">Marketing (2%)</span>
+                        <span class="value">R$ 0,83</span>
+                    </div>
+                    <div class="data-row">
+                        <span class="label">Reserva Custos Fixos (10%)</span>
+                        <span class="value">R$ 4,15</span>
+                    </div>
+                    <div class="data-row">
+                        <span class="label">Lucro Líquido (Real)</span>
+                        <span class="value highlight">R$ 21,60</span>
+                    </div>
+                </div>
+
+                <div class="stats-card">
+                    <h3>Indicadores de Performance</h3>
+                    <div class="data-row">
+                        <span class="label">Markup Divisor</span>
+                        <span class="value">3.45x</span>
+                    </div>
+                    <div class="data-row">
+                        <span class="label">Margem de Lucro Bruta</span>
+                        <span class="value">71,1%</span>
+                    </div>
+                    <div class="data-row">
+                        <span class="label">Margem Líquida</span>
+                        <span class="value">52,1%</span>
+                    </div>
+                    <div class="chart-sim">
+                        <div class="chart-fill" style="width: 52.1%;"></div>
+                    </div>
+                    <p style="font-size: 0.8rem; color: #999; margin-top: 1rem;">Eficiência operacional acima da média do setor de cosméticos botânicos.</p>
+                </div>
+            </div>
+
+            <div class="stats-card fade-in delay-2" style="margin-top: 2rem; text-align: center; background: var(--sage-forest); color: white;">
+                <h3 style="color: white;">Preço Sugerido para Venda</h3>
+                <div style="font-size: 3.5rem; font-weight: 600;">R$ 41,48</div>
+                <p>Valor posicionado no segmento Premium/Sustentável.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2026 Ethora - Design & Finance por Antigravity</p>
+    </footer>
+</body>
+</html>

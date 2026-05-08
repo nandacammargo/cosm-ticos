@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sérum Bio-Retinol Bakuchiol | Ethora</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+    <style>
+        .product-page {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 4rem;
+            padding: 8rem 10% 4rem;
+        }
+        .product-image img {
+            width: 100%;
+            border-radius: 30px;
+            box-shadow: 0 20px 50px rgba(0,0,0,0.05);
+        }
+        .product-info h1 { font-size: 3.5rem; margin-bottom: 1.5rem; color: var(--sage-forest); }
+        .product-info .price { font-size: 2rem; color: var(--terracotta); font-weight: 600; margin-bottom: 2rem; }
+        .product-info p { font-size: 1.1rem; color: #555; margin-bottom: 2rem; }
+        
+        .asset-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 2rem 0;
+        }
+        .asset-table td {
+            padding: 1rem;
+            border-bottom: 1px solid #eee;
+        }
+        .asset-table .asset-name { font-weight: 600; color: var(--botanical-green); }
+
+        .section-title { font-size: 1.8rem; margin-top: 3rem; margin-bottom: 1rem; }
+        
+        .faq-item { margin-bottom: 1.5rem; }
+        .faq-item h4 { color: var(--sage-forest); margin-bottom: 0.5rem; }
+
+        .sustainability-box {
+            background: var(--sand);
+            padding: 2rem;
+            border-radius: 20px;
+            margin-top: 2rem;
+        }
+
+        .cta-container { display: flex; gap: 1rem; margin-top: 3rem; }
+
+        @media (max-width: 968px) {
+            .product-page { grid-template-columns: 1fr; padding-top: 6rem; }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo"><a href="index.html" style="text-decoration: none; color: inherit;">Ethora</a></div>
+            <ul>
+                <li><a href="index.html">Início</a></li>
+                <li><a href="index.html#shop">Produtos</a></li>
+                <li><a href="analise_financeira.html">Financeiro</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <div class="product-page">
+            <div class="product-image">
+                <img src="ethora_bakuchiol.png" alt="Sérum Bio-Retinol Bakuchiol">
+            </div>
+            <div class="product-info">
+                <h1>Sérum Bio-Retinol: Renovação sem Irritação</h1>
+                <p class="price">R$ 89,00</p>
+                <p>
+                    O Bakuchiol é a revolução botânica de 2026. Extraído da planta Psoralea corylifolia, ele oferece os mesmos benefícios de renovação celular e síntese de colágeno do Retinol, mas com uma suavidade incomparável. 100% fotossensível e seguro para peles sensíveis.
+                </p>
+                
+                <div class="cta-container">
+                    <a href="#" class="cta-btn">Adicionar à Bolsa</a>
+                    <a href="#" class="cta-btn" style="background: transparent; border: 1px solid var(--botanical-green); color: var(--botanical-green);">Lista de Desejos</a>
+                </div>
+
+                <h3 class="section-title">Ativos Preciosos</h3>
+                <table class="asset-table">
+                    <tr>
+                        <td class="asset-name">Bakuchiol 1%</td>
+                        <td>Estimula o colágeno e reduz linhas finas de forma gentil.</td>
+                    </tr>
+                    <tr>
+                        <td class="asset-name">Óleo de Rosa Mosqueta</td>
+                        <td>Regeneração celular e hidratação profunda.</td>
+                    </tr>
+                    <tr>
+                        <td class="asset-name">Esqualano Vegetal</td>
+                        <td>Mimetiza a barreira lipídica da pele, selando a hidratação.</td>
+                    </tr>
+                </table>
+
+                <h3 class="section-title">Como Usar seu Ritual</h3>
+                <ol style="padding-left: 1.5rem; line-height: 2;">
+                    <li>Limpe o rosto com a Argila Branca Ethora.</li>
+                    <li>Aplique 3-4 gotas no rosto e pescoço ainda úmidos.</li>
+                    <li>Massageie suavemente com movimentos ascendentes até a absorção.</li>
+                    <li>Finalize com seu hidratante Ethora preferido.</li>
+                </ol>
+
+                <div class="sustainability-box">
+                    <h3 style="margin-bottom: 1rem;">Cuidado com o Ciclo (Descarte)</h3>
+                    <p style="font-size: 0.95rem;">
+                        <strong>Frasco:</strong> Lave e encaminhe para reciclagem de vidros.<br>
+                        <strong>Rótulo:</strong> Retire o rótulo de papel semente e plante em um vaso com terra.<br>
+                        <strong>Pipeta:</strong> Separe o vidro do bulbo de borracha para descarte seletivo.
+                    </p>
+                </div>
+
+                <h3 class="section-title">Dúvidas Frequentes (FAQ)</h3>
+                <div class="faq-item">
+                    <h4>Pode ser usado de dia?</h4>
+                    <p>Sim! Ao contrário do Retinol sintético, o Bakuchiol é estável à luz e não causa sensibilidade solar.</p>
+                </div>
+                <div class="faq-item">
+                    <h4>É indicado para pele oleosa?</h4>
+                    <p>Com certeza. O esqualano vegetal é não-comedogênico e ajuda a equilibrar a produção natural de sebo.</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer style="background: var(--sand); padding: 4rem 10%; text-align: center;">
+        <p>&copy; 2026 Ethora | Alta Tecnologia Natural</p>
+    </footer>
+</body>
+</html>

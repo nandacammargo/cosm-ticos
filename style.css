@@ -1,0 +1,248 @@
+    --sage-forest: #4A5D4E;
+    --misty-sage: #A3B18A;
+    --pale-sprout: #E9EDC9;
+    --terracotta: #D4A373;
+    --sand: #F5F2ED;
+    --off-white: #FAF9F6;
+    --text-dark: #2D3436;
+    --glass: rgba(255, 255, 255, 0.5);
+    --botanical-green: #5B7562;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    background-color: var(--off-white);
+    color: var(--text-dark);
+    line-height: 1.6;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, .serif {
+    font-family: 'Playfair Display', serif;
+    font-weight: 500;
+}
+
+header {
+    padding: 2rem 5%;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    z-index: 1000;
+    backdrop-filter: blur(10px);
+    background: var(--glass);
+    border-bottom: 1px solid rgba(0,0,0,0.05);
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 1.8rem;
+    font-weight: 600;
+    letter-spacing: 2px;
+    color: var(--sage-forest);
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 2rem;
+}
+
+nav ul li {
+    font-weight: 400;
+    cursor: pointer;
+    transition: color 0.3s;
+}
+
+nav ul li:hover {
+    color: var(--terracotta);
+}
+
+main {
+    margin-top: 80px;
+}
+
+section {
+    padding: 6rem 10%;
+}
+
+#hero {
+    text-align: center;
+    background: linear-gradient(180deg, #fff 0%, var(--warm-sand) 100%);
+    min-height: 80vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.hero-content h1 {
+    font-size: 4rem;
+    font-weight: 300;
+    margin-bottom: 1.5rem;
+    color: var(--sage-forest);
+}
+
+.hero-content p {
+    font-size: 1.2rem;
+    max-width: 600px;
+    margin: 0 auto 3rem;
+    color: #666;
+}
+
+.hero-image {
+    max-width: 800px;
+    margin: 0 auto;
+    border-radius: 30px;
+    overflow: hidden;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+    transform: translateY(0);
+    transition: transform 0.5s ease;
+}
+
+.hero-image:hover {
+    transform: translateY(-10px);
+}
+
+.hero-image img {
+    width: 100%;
+    display: block;
+}
+
+#names h2, #palette h2, #logo-concept h2 {
+    text-align: center;
+    font-size: 2.5rem;
+    margin-bottom: 3rem;
+    font-weight: 300;
+    color: var(--sage-forest);
+}
+
+.name-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 1.5rem;
+}
+
+.name-card {
+    background: white;
+    padding: 2rem;
+    border-radius: 20px;
+    border: 1px solid rgba(0,0,0,0.05);
+    transition: all 0.3s ease;
+    text-align: center;
+}
+
+.name-card h3 {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    color: var(--sage-forest);
+}
+
+.name-card.active {
+    background: var(--sage-forest);
+    color: white;
+    transform: scale(1.05);
+    box-shadow: 0 10px 30px rgba(74, 93, 78, 0.3);
+}
+
+.name-card.active h3 {
+    color: white;
+}
+
+.palette-container {
+    display: flex;
+    justify-content: center;
+    gap: 1rem;
+    flex-wrap: wrap;
+}
+
+.color-swatch {
+    width: 150px;
+    height: 200px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 1.5rem;
+    color: white;
+    font-weight: 600;
+    transition: transform 0.3s;
+    cursor: pointer;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+}
+
+.color-swatch:hover {
+    transform: translateY(-10px) scale(1.05);
+}
+
+.color-swatch span {
+    text-shadow: 0 2px 4px rgba(0,0,0,0.2);
+}
+
+#logo-concept {
+    background-color: white;
+    border-radius: 50px 50px 0 0;
+}
+
+.concept-content {
+    max-width: 800px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.logo-description {
+    display: flex;
+    gap: 3rem;
+    margin-top: 3rem;
+    text-align: left;
+}
+
+.logo-description .item {
+    flex: 1;
+}
+
+.logo-description .icon {
+    font-size: 2.5rem;
+    display: block;
+    margin-bottom: 1rem;
+}
+
+footer {
+    padding: 3rem;
+    text-align: center;
+    background: var(--sage-forest);
+    color: white;
+    font-size: 0.9rem;
+    letter-spacing: 1px;
+}
+
+/* Animations */
+.fade-in {
+    opacity: 0;
+    transform: translateY(20px);
+    animation: fadeIn 0.8s forwards;
+}
+
+.delay-1 { animation-delay: 0.2s; }
+.delay-2 { animation-delay: 0.4s; }
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-content h1 { font-size: 2.5rem; }
+    .logo-description { flex-direction: column; gap: 1.5rem; }
+}

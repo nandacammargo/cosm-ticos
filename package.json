@@ -1,0 +1,16 @@
+{
+  "name": "ethora-cosmeticos",
+  "version": "1.0.0",
+  "description": "E-commerce de luxo sustentável Ethora",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx -y http-server -p 3000"
+  },
+  "keywords": [
+    "cosmeticos",
+    "natural",
+    "skincare"
+  ],
+  "author": "Antigravity",
+  "license": "ISC"
+}
